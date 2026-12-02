@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Adınız Soyadınız | Portfolyo</title>
+  <meta name="description" content="Kişisel portfolyo ve blog sitem.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="#" class="logo">AS</a>
+    <button class="menu-toggle" aria-label="Menüyü aç">☰</button>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#hakkimda">Hakkımda</a></li>
+        <li><a href="#projeler">Projeler</a></li>
+        <li><a href="#blog">Blog</a></li>
+        <li><a href="#iletisim">İletişim</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Merhaba, ben <span>Adınız Soyadınız</span></h1>
+    <p>Yazılım geliştirici | Web ve backend projeleri</p>
+    <a href="#projeler" class="btn">Projelerimi Gör</a>
+  </section>
+
+  <section id="hakkimda" class="section">
+    <h2>Hakkımda</h2>
+    <p class="about-text">
+      Buraya kendinizi kısaca tanıtan birkaç cümle yazın. Hangi teknolojilerle çalıştığınızı,
+      hangi alanlara ilgi duyduğunuzu ve neler üzerinde çalıştığınızı belirtebilirsiniz.
+    </p>
+    <div class="skills">
+      <span>HTML</span>
+      <span>CSS</span>
+      <span>JavaScript</span>
+      <span>Python</span>
+      <span>Git</span>
+    </div>
+  </section>
+
+  <section id="projeler" class="section alt">
+    <h2>Projeler</h2>
+    <div class="grid">
+      <article class="card">
+        <h3>Görev Yöneticisi</h3>
+        <p>localStorage ile veri saklayan, görev ekleme ve tamamlama özellikli to-do uygulaması.</p>
+        <div class="tags"><span>HTML</span><span>JavaScript</span></div>
+        <a href="https://github.com/kullanici-adi/gorev-yoneticisi" target="_blank" rel="noopener">GitHub →</a>
+      </article>
+
+      <article class="card">
+        <h3>Hava Durumu Uygulaması</h3>
+        <p>Açık bir API'den veri çekip şehir bazlı tahminleri gösteren Python uygulaması.</p>
+        <div class="tags"><span>Python</span><span>API</span></div>
+        <a href="#" target="_blank" rel="noopener">GitHub →</a>
+      </article>
+
+      <article class="card">
+        <h3>REST API</h3>
+        <p>Kullanıcı kaydı ve kimlik doğrulaması olan Node.js/Express tabanlı bir servis.</p>
+        <div class="tags"><span>Node.js</span><span>Express</span></div>
+        <a href="#" target="_blank" rel="noopener">GitHub →</a>
+      </article>
+    </div>
+  </section>
+
+  <section id="blog" class="section">
+    <h2>Blog</h2>
+    <div class="blog-list">
+      <article class="post">
+        <span class="date">2 Aralık 2026</span>
+        <h3>İlk Yazım: Neden Portfolyo Oluşturdum?</h3>
+        <p>Kısa bir özet yazısı. Gerçek yazılarınızı buraya ekleyebilirsiniz.</p>
+        <a href="#">Devamını oku →</a>
+      </article>
+
+      <article class="post">
+        <span class="date">28 Kasım 2026</span>
+        <h3>JavaScript'te DOM Manipülasyonu</h3>
+        <p>DOM ile çalışırken dikkat edilmesi gereken temel noktalar üzerine notlar.</p>
+        <a href="#">Devamını oku →</a>
+      </article>
+    </div>
+  </section>
+
+  <section id="iletisim" class="section alt">
+    <h2>İletişim</h2>
+    <form id="iletisimFormu" class="contact-form">
+      <input type="text" id="ad" placeholder="Adınız" required>
+      <input type="email" id="eposta" placeholder="E-posta adresiniz" required>
+      <textarea id="mesaj" rows="5" placeholder="Mesajınız" required></textarea>
+      <button type="submit" class="btn">Gönder</button>
+      <p id="formMesaji" class="form-message"></p>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Adınız Soyadınız. Tüm hakları saklıdır.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
